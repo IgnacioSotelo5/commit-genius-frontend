@@ -1,5 +1,7 @@
+import { useDarkMode } from "../hooks/useDarkMode";
+
 export function Background() {
-  const isDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+  const isDark = useDarkMode();
 
   return (
     <div className="absolute top-0 bottom-0 -z-10 pt-52 w-full">
