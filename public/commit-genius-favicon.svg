@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Rocket body -->
+  <path d="M12 2L9 9L3 12L9 15L12 22L15 15L21 12L15 9L12 2Z" fill="#3b82f6" stroke="#3b82f6" stroke-width="1" />
+  <!-- Rocket window -->
+  <circle cx="12" cy="12" r="2" fill="white" stroke="none"/>
+  <!-- Rocket flames -->
+  <path d="M12 15L10.5 18L12 17L13.5 18L12 15" fill="#ff9500" stroke="#ff9500" stroke-width="1" />
+</svg>
